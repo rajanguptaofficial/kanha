@@ -1,8 +1,6 @@
-
-
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:kanha_bmc/pages/splash.dart';
+import 'package:kanha_bmc/modules/onboarding/view/splash.dart';
 
 void main() {
   runApp(const MyApp());
@@ -14,10 +12,9 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return const GetMaterialApp(
-      title: 'BMC App',
+      title: 'Kanha BMC',
       home: SplashScreen(),
       debugShowCheckedModeBanner: false,
     );
   }
 }
-
